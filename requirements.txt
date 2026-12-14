@@ -1,0 +1,9 @@
+
+requests
+langchain-groq
+streamlit
+python-dotenv
+fastapi
+pydantic
+uvicorn
+qdrant-client

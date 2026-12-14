@@ -1,0 +1,27 @@
+# Dataset and data files
+data/
+dataset/
+*.csv
+*.xlsx
+*.json
+
+# Database
+*.db
+*.sqlite3
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Generated vector databases
+chroma_db/
+vector_db/
+
+# Logs
+*.log
